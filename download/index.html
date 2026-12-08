@@ -47,12 +47,6 @@
   .badge { display: inline-block; line-height: 0; transition: transform .15s ease; }
   .badge img { height: 60px; width: auto; }
   .badge:hover { transform: translateY(-1px); }
-  .cta { display: inline-block; background: var(--brand); color: #fff; text-decoration: none;
-    padding: 16px 32px; border-radius: 999px; font-weight: 600; font-size: 1.1rem;
-    box-shadow: 0 6px 20px rgba(18,51,61,.18); transition: transform .15s ease; }
-  .cta:hover { transform: translateY(-1px); }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cta { color: #10181b; } }
-  :root[data-theme="dark"] .cta { color: #10181b; }
   .free { margin-top: 12px; font-size: .9rem; color: var(--muted); }
   .phone { justify-self: center; width: min(320px, 80vw); aspect-ratio: 9 / 16; border-radius: 36px; overflow: hidden;
     background: #0b2028; border: 10px solid #0b2028; box-shadow: 0 24px 60px rgba(18,51,61,.28); }
@@ -90,7 +84,7 @@
       <p class="free">Free for iPhone.</p>
     </div>
     <div class="phone">
-      <video src="stumble-overview.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A short tour of the Stumble app"></video>
+      <video src="stumble-overview-v2.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A short tour of the Stumble app"></video>
     </div>
   </section>
 </div>
@@ -111,7 +105,9 @@
   <section class="close">
     <h2>Every block has a story.</h2>
     <p>Download Stumble and find out what happened on yours.</p>
-    <a class="cta" href="https://apps.apple.com/us/app/stumble-new-york-city/id6809660215" data-cta="footer">Download Stumble free</a>
+    <a class="badge" href="https://apps.apple.com/us/app/stumble-new-york-city/id6809660215" data-cta="footer">
+      <img src="app-store-badge.svg" alt="Download on the App Store" width="180" height="60">
+    </a>
   </section>
 </div>
 
